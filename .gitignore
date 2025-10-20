@@ -1,7 +1,9 @@
 ﻿################################################################################
-# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+# Visual Studio / .NET Build Ignore Rules
 ################################################################################
 
-/.vs
-/LearningManagementSystem/LearningManagementSystem/obj
-/LearningManagementSystem/.vs/LearningManagementSystem
+# Ignore Visual Studio settings folder
+.vs/
+
+# Ignore all bin and obj folders (anywhere in the repo)
+**
